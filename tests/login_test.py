@@ -17,7 +17,7 @@ def driver():
 
 def test_valid_login(driver):
     wait = WebDriverWait(driver, 10)
-    driver.get("https://the-internet.herokuapp.com/login")
+    driver.get("http://localhost/opencart/")
 
     # Enter valid credentials and submit
     wait.until(EC.visibility_of_element_located((By.ID, "username"))).send_keys("tomsmith")
